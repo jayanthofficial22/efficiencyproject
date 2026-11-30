@@ -1,0 +1,88 @@
+{
+ "Logistic Regression": {
+  "accuracy": 0.9237,
+  "macro_f1": 0.8591773319990196,
+  "f1_per_class": {
+   "Low": 0.9591,
+   "Medium": 0.8168,
+   "High": 0.8016
+  },
+  "confusion": [
+   [
+    14486,
+    1113,
+    0
+   ],
+   [
+    123,
+    3402,
+    266
+   ],
+   [
+    0,
+    24,
+    586
+   ]
+  ],
+  "cv_macro_f1_mean": 0.8606268462378421,
+  "cv_macro_f1_std": 0.0028073460521969742
+ },
+ "Random Forest": {
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "f1_per_class": {
+   "Low": 1.0,
+   "Medium": 1.0,
+   "High": 1.0
+  },
+  "confusion": [
+   [
+    15599,
+    0,
+    0
+   ],
+   [
+    0,
+    3791,
+    0
+   ],
+   [
+    0,
+    0,
+    610
+   ]
+  ],
+  "cv_macro_f1_mean": 0.9998276582270987,
+  "cv_macro_f1_std": 0.0002643191842298757
+ },
+ "XGBoost": {
+  "accuracy": 0.9972,
+  "macro_f1": 0.9966846811207081,
+  "f1_per_class": {
+   "Low": 0.9982,
+   "Medium": 0.9926,
+   "High": 0.9992
+  },
+  "confusion": [
+   [
+    15559,
+    40,
+    0
+   ],
+   [
+    15,
+    3775,
+    1
+   ],
+   [
+    0,
+    0,
+    610
+   ]
+  ]
+ },
+ "leak_check_tree_speed_error_only": {
+  "accuracy": 1.0,
+  "macro_f1": 1.0
+ }
+}
